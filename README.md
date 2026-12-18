@@ -16,6 +16,8 @@ Reference implementations of patterns I use in production. Each has a README, au
 
 | Project | What it shows |
 |---|---|
+| [J1939 Log Analyzer (live demo)](https://hamzamehmood46.github.io/j1939-log-analyzer-dotnet/) | Decodes 29-bit J1939 CAN logs and flags out-of-range values, sensor errors, spikes and dropped messages; editable signal catalog, CLI and browser UI; synthetic data; 73 tests |
+| [Durability Analyzer (live demo)](https://hamzamehmood46.github.io/durability-analyzer-dotnet/) | Fatigue life from a load history: rainflow counting, S-N curve, Goodman correction, Miner damage, what-if load slider; synthetic data; 47 tests |
 | [Hold My Seat](https://hamzamehmood46.github.io/seat-booking-dotnet/) | Seat booking in C# (live demo): expiring holds, all-or-nothing reservations, idempotent purchases, and no double-booking under real multi-threaded contention |
 | [Till: Point of Sale](https://hamzamehmood46.github.io/point-of-sale-dotnet/) | Offline-first register in C# (live demo): split payments, refunds, drawer reconciliation, and sales that sync exactly once after an outage |
 | [Pipeline CRM (live demo)](https://hamzamehmood46.github.io/mini-crm-dotnet/) | CRM-style project: duplicate-proof lead conversion, strict deal pipeline, forecast, OData-style filters, versioned sync to another system; 142 tests |
