@@ -16,6 +16,8 @@ Reference implementations of patterns I use in production. Each has a README, au
 
 | Project | What it shows |
 |---|---|
+| [Test Rig Runner (live demo)](https://hamzamehmood46.github.io/test-rig-runner-dotnet/) | JSON test plans against a simulated vehicle controller, sensor fault injection, flaky detection, requirement traceability, HTML and JUnit reports; 24 tests |
+| [Vibration Anomaly Detector (live demo)](https://hamzamehmood46.github.io/vibration-anomaly-dotnet/) | Isolation forest written from scratch against a z-score baseline on synthetic vibration data; the baseline wins (F1 0.94 vs 0.74); 21 tests |
 | [J1939 Log Analyzer (live demo)](https://hamzamehmood46.github.io/j1939-log-analyzer-dotnet/) | Decodes 29-bit J1939 CAN logs and flags out-of-range values, sensor errors, spikes and dropped messages; editable signal catalog, CLI and browser UI; synthetic data; 73 tests |
 | [Durability Analyzer (live demo)](https://hamzamehmood46.github.io/durability-analyzer-dotnet/) | Fatigue life from a load history: rainflow counting, S-N curve, Goodman correction, Miner damage, what-if load slider; synthetic data; 47 tests |
 | [Ask My Portfolio (live demo)](https://hamzamehmood46.github.io/portfolio-ask-dotnet/) | Grounded chatbot that answers only from my project READMEs, cites its sources and says "I don't know" otherwise; stand-in model; 91 tests |
